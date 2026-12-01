@@ -1,0 +1,14 @@
+# Replace each @username with the real GitHub username, then uncomment.
+# Lets GitHub auto-request the owner as reviewer.
+# /scripts/collect_interviews.py  @m1-username
+# /data/sources.json              @m1-username
+# /docs/                          @m1-username
+# /scripts/prepare_dataset.py     @m2-username
+# /data/elon_qa.json              @m2-username
+# /notebook.ipynb                 @m3-username
+# /evaluation/                    @m4-username
+# /scripts/export_model.py        @m5-username
+# /app/                           @m6-username
+# /requirements.txt               @m6-username
+# /ui/                            @m7-username
+# /.devcontainer/                 @m7-username
