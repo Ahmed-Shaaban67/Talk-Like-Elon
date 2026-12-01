@@ -1,0 +1,2 @@
+# Runtime dependencies for the FastAPI app — owned by M6.
+# Pin exact versions (package==x.y.z). Training-only libraries do NOT go here.
