@@ -1,0 +1,405 @@
+{
+  "created": "2026-12-02",
+  "method": "Independent JavaScript re-implementation of DATA_CONTRACT.md §3, run in a browser on the live English posts (2 s between requests). Contains only IDs, counts and hashes — no transcript text.",
+  "interviews": {
+    "emi_20201211_axel-springer-award-2020": {
+      "n_turns": 95,
+      "n_elon_turns": 48,
+      "n_paragraphs": 103,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:ef7f1299e96573569f0c107cd45439561c5372f36eef4cad9da795c058a06aa9"
+    },
+    "emi_20201222_lex-fridmans-artificial-intelligence-podcast-i-2": {
+      "n_turns": 103,
+      "n_elon_turns": 51,
+      "n_paragraphs": 108,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:315513ba0908bbdd41e8ed2039fa00c36bdd82735ea573a8e5d288f8d069e959"
+    },
+    "emi_20210113_lex-fridmans-artificial-intelligence-podcast-ii": {
+      "n_turns": 83,
+      "n_elon_turns": 41,
+      "n_paragraphs": 107,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:780f282c3fffbeb6c17c01c886f233f8dfc9850930d899bd7d8615d557a51589"
+    },
+    "emi_20210121_ted-talk-2017-english": {
+      "n_turns": 143,
+      "n_elon_turns": 71,
+      "n_paragraphs": 161,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:b3f53934f41f057f79e64edcd80246cb44bcaa8e67e9bc4b848aa3ce239913cb"
+    },
+    "emi_20210125_the-joe-rogan-experience-1169-elon-musk-i-english": {
+      "n_turns": 119,
+      "n_elon_turns": 60,
+      "n_paragraphs": 124,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:9b2dd8486b2ce66a38cf161d239146329166d62dde3f4d2d612724150c023ffd"
+    },
+    "emi_20210128_the-joe-rogan-experience-1169-elon-musk-ii-english": {
+      "n_turns": 136,
+      "n_elon_turns": 65,
+      "n_paragraphs": 142,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:0a294858d3df61cdddd5dc0e9dfab5eeea5b31a9f4d5e44f54f1eeff97da2770"
+    },
+    "emi_20210203_the-joe-rogan-experience-1169-elon-musk-iii-english": {
+      "n_turns": 331,
+      "n_elon_turns": 163,
+      "n_paragraphs": 336,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:660d5ed2e7674412ff6bc6d1875bf89794ac19f953d78b14d9d1f315a83d0136"
+    },
+    "emi_20210209_the-joe-rogan-experience-1169-elon-musk-iv-english": {
+      "n_turns": 228,
+      "n_elon_turns": 110,
+      "n_paragraphs": 244,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:836191a299ac8afb0c6f7bd001abadac2b715d6bd16e596e8772aa2608fd2ae1"
+    },
+    "emi_20210216_1-on-1-with-sandy-munro-english": {
+      "n_turns": 92,
+      "n_elon_turns": 46,
+      "n_paragraphs": 121,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:09f36195f2d40796d7224d9585476ccb21d05b7990d7faf1007884dc1ac7752a"
+    },
+    "emi_20210224_the-joe-rogan-experience-1169-elon-musk-v-english": {
+      "n_turns": 476,
+      "n_elon_turns": 233,
+      "n_paragraphs": 489,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:388fa695e8247866308e411bb38550cbf4756270a2126c2b2a91645a88f93773"
+    },
+    "emi_20210302_the-joe-rogan-experience-1470-elon-musk-i-english": {
+      "n_turns": 186,
+      "n_elon_turns": 93,
+      "n_paragraphs": 192,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:1c5a0148972596c433e46ebfcab38c635f888efcbdfd7e56b4f8c885dbe5c6b2"
+    },
+    "emi_20210308_axel-springer-award-2020-pioneers-talk-english": {
+      "n_turns": 111,
+      "n_elon_turns": 50,
+      "n_paragraphs": 138,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:4fdd676660d9f3a90abd5082b49466d41e8b6cc114d225dd0fade642bc3dc7a5"
+    },
+    "emi_20210310_elon-musk-on-how-to-build-the-future-interview-with-sam-altman-english": {
+      "n_turns": 58,
+      "n_elon_turns": 29,
+      "n_paragraphs": 66,
+      "n_blockquotes_excluded": 2,
+      "content_hash": "sha256:0307e770b55670ad26fe461326f9037d2f2604889e9a366f15ba3206941f98c3"
+    },
+    "emi_20210315_interview-with-elon-musk-on-chinese-television-2015-english": {
+      "n_turns": 103,
+      "n_elon_turns": 54,
+      "n_paragraphs": 119,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:ddb998d5fe2d43191414f7f6eb059014b7522db97e1697da808377bad8b803d7"
+    },
+    "emi_20210317_the-joe-rogan-experience-1470-elon-musk-ii-english": {
+      "n_turns": 180,
+      "n_elon_turns": 90,
+      "n_paragraphs": 189,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:098e29e091259cb5619da0b4f14456035d04b0fea1bdca1b6cba8ef88069ae76"
+    },
+    "emi_20210321_everyday-astronaut-a-conversation-with-elon-musk-about-starship-english": {
+      "n_turns": 71,
+      "n_elon_turns": 34,
+      "n_paragraphs": 80,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:29fc41d303cfdf3c31bf7204cde22c2c487f7e369e27e03b9c986605f8ac61c3"
+    },
+    "emi_20210327_starship-presentation-2019-english": {
+      "n_turns": 7,
+      "n_elon_turns": 6,
+      "n_paragraphs": 54,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:3abfbd02e756c8bb67c79efca9d5dd8d2719d2e8fa4f184c0324d81c30eaf5be"
+    },
+    "emi_20210330_the-joe-rogan-experience-1470-elon-musk-iii-english": {
+      "n_turns": 131,
+      "n_elon_turns": 65,
+      "n_paragraphs": 137,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:f4742063e29c6ab01e1d282db2c8caa9699e0ff9162bf34adee4fbf73ae9c775"
+    },
+    "emi_20210401_the-joe-rogan-experience-1470-elon-musk-iv-english": {
+      "n_turns": 157,
+      "n_elon_turns": 77,
+      "n_paragraphs": 160,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:e10dbce894d1f64ad1018f8636fced839d88881defdb3073755c78dfd49b1cf4"
+    },
+    "emi_20210404_2020-annual-shareholder-meeting-and-battery-day-i-shareholder-presentation-english": {
+      "n_turns": 1,
+      "n_elon_turns": 1,
+      "n_paragraphs": 33,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:f189914d93cceebc20f438efb37235dc5654b61d0f56c579541d2cc46eb403f8"
+    },
+    "emi_20210408_2020-annual-shareholder-meeting-and-battery-day-ii-battery-day-presentation-1-2-english": {
+      "n_turns": 67,
+      "n_elon_turns": 33,
+      "n_paragraphs": 87,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:262ac06d520d18f1808995e966784519df37f0d6e9b00cadfb1ba0d8aaf158c5"
+    },
+    "emi_20210410_the-joe-rogan-experience-1470-elon-musk-the-full-interview": {
+      "n_turns": 654,
+      "n_elon_turns": 325,
+      "n_paragraphs": 678,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:7af393d95473ba762dd09d85962bcbcb2e591d92cb23d46ae87e1d68de661c8e"
+    },
+    "emi_20210413_2020-annual-shareholder-meeting-and-battery-day-iii-battery-day-presentation-2-2": {
+      "n_turns": 56,
+      "n_elon_turns": 28,
+      "n_paragraphs": 81,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:607f5ddcfa19ac84ba11a65e8076a881bf5365ae6e91156de9ff6e1a5eceb916"
+    },
+    "emi_20210419_2020-annual-shareholder-meeting-and-battery-day-iv-questions-and-answers": {
+      "n_turns": 99,
+      "n_elon_turns": 38,
+      "n_paragraphs": 128,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:8f539828d68a419784fa92d7808de1bdf44656b708a5c76165b9f7b31c288835"
+    },
+    "emi_20210421_the-joe-rogan-experience-1169-elon-musk-the-full-interview": {
+      "n_turns": 1291,
+      "n_elon_turns": 631,
+      "n_paragraphs": 1335,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:c59152db7b4ad21dc3c10f0c2c89723ffbca701402eaca647d304a9f6cea8da8"
+    },
+    "emi_20210423_entrepreneurship-on-khan-academy-interview-by-sal-khan-with-elon-musk": {
+      "n_turns": 108,
+      "n_elon_turns": 54,
+      "n_paragraphs": 114,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:595279b8e09bfd8765631cfc60bd993d29dcfbcbc658f58f56fd4ad78b6bff3c"
+    },
+    "emi_20210424_2020-annual-shareholder-meeting-and-battery-day-all-in-one-version-english": {
+      "n_turns": 223,
+      "n_elon_turns": 100,
+      "n_paragraphs": 329,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:05fdef997003da9f4557a53a419395886d4a904f4b07c77a0c9a366f9c4b3c35"
+    },
+    "emi_20210428_khan-academys-entrepreneurship-interview-with-elon-musk-part-2-2013-english": {
+      "n_turns": 83,
+      "n_elon_turns": 38,
+      "n_paragraphs": 96,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:0efa84840c029298a33df9cc6327c59e52e81b7bacafc9dd1dcbc04bbc0ffef2"
+    },
+    "emi_20210429_khan-academys-interview-with-elon-musk-in-2013-all-in-one-version-english": {
+      "n_turns": 191,
+      "n_elon_turns": 92,
+      "n_paragraphs": 210,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:aa16358c1f555f93e01d7c737076d81c7ab4d0f55a11ce23b8bb69e5f679956a"
+    },
+    "emi_20210507_neuralink-demo-event-2020-i-the-presentation": {
+      "n_turns": 1,
+      "n_elon_turns": 1,
+      "n_paragraphs": 34,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:2e6124574d8030653996d6869061e6651db75a4ee4aeca7f0cac0aebb0c395d4"
+    },
+    "emi_20210527_neuralink-demo-event-2020-ii-questions-and-answers": {
+      "n_turns": 142,
+      "n_elon_turns": 39,
+      "n_paragraphs": 158,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:3ab3dbb2d2aed742554e9b2f6d515065bc39cc39de1562676c38af6d6366e0cb"
+    },
+    "emi_20210607_third-row-tesla-podcast-elon-musks-story-part-i-english": {
+      "n_turns": 74,
+      "n_elon_turns": 33,
+      "n_paragraphs": 90,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:f3d8f5cbaebe83ab23a80a98bd60118bc188f4e8fa1c67e0ca83516c5ba3c0f8"
+    },
+    "emi_20210613_model-s-plaid-delivery-event-english": {
+      "n_turns": 4,
+      "n_elon_turns": 2,
+      "n_paragraphs": 36,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:bce8b433151e7039239ce2062d2ab351526ab562a58cfca6872e1eb8118847de"
+    },
+    "emi_20210629_third-row-tesla-podcast-elon-musks-story-part-ii-english": {
+      "n_turns": 98,
+      "n_elon_turns": 42,
+      "n_paragraphs": 112,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:35f8f25943e346dba841770dc8d459b28bac92dee7ee46a9f58a4b27f0e6b894"
+    },
+    "emi_20210814_third-row-tesla-podcast-elon-musks-story-part-3": {
+      "n_turns": 144,
+      "n_elon_turns": 48,
+      "n_paragraphs": 156,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:2eeb2fe137fc3eb2f4ef5d9fd0ba6727eb84d1039023106c33ed4ba71b1c0db6"
+    },
+    "emi_20210831_tesla-ai-day-the-presentation-i": {
+      "n_turns": 3,
+      "n_elon_turns": 1,
+      "n_paragraphs": 69,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:f1a77ad8cc97d07f571141293be847009d11963a8d19cda8e9610a13cf276d20"
+    },
+    "emi_20210926_world-internet-conference-china-2021-english": {
+      "n_turns": 7,
+      "n_elon_turns": 4,
+      "n_paragraphs": 12,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:73888d47220ca7695647d3c990c79369899f33295ed407ce34fc4f1a0f6e3698"
+    },
+    "emi_20210929_tesla-ai-day-the-presentation-ii": {
+      "n_turns": 4,
+      "n_elon_turns": 0,
+      "n_paragraphs": 70,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:cd4d86beab241a812555dd1ec68bf634b64778c0074094011dafc314a280eb46"
+    },
+    "emi_20211007_codecon-2021-english": {
+      "n_turns": 275,
+      "n_elon_turns": 132,
+      "n_paragraphs": 299,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:2b9b8b74ad72e3c5d40de6e962afcce08843b241ede51e2aa072167487fc7334"
+    },
+    "emi_20211104_codecon-2021-ii-english": {
+      "n_turns": 143,
+      "n_elon_turns": 66,
+      "n_paragraphs": 158,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:4e658e7ae2e02fda84a91f7410f05b5bc0a6ac19df8e7d44dfb5ef5851c9adde"
+    },
+    "emi_20211119_tesla-ai-day-the-tesla-bot": {
+      "n_turns": 39,
+      "n_elon_turns": 14,
+      "n_paragraphs": 53,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:d9bcd946ba29e2a983db5f8599d922c6f5324c80fcc5e5cba824ac9a2c70dcee"
+    },
+    "emi_20211217_wall-street-journal-interview-2021-english": {
+      "n_turns": 81,
+      "n_elon_turns": 40,
+      "n_paragraphs": 101,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:f2abce67b4b59f8e05cc893e62f567e799da48de58e648a745450afb57b0c65b"
+    },
+    "emi_20211218_times-2021-person-of-the-year": {
+      "n_turns": 14,
+      "n_elon_turns": 7,
+      "n_paragraphs": 14,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:c03ea3d869f35b3a9caaab1909df5cf3d2bed1dbea5f20994b7eafc2379c8af2"
+    },
+    "emi_20220118_lex-fridman-ai-podcast-iii-part-1": {
+      "n_turns": 76,
+      "n_elon_turns": 38,
+      "n_paragraphs": 87,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:2bc7e7749307097a050c60a2f0d8cf092e15ecc44e35b5d7b926a10c31593bb0"
+    },
+    "emi_20220123_lex-fridman-podcast-iii-part-2": {
+      "n_turns": 74,
+      "n_elon_turns": 37,
+      "n_paragraphs": 85,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:1f8d5e00baa7f5006c2d0834d35bf8c3633ab0a8810b08d4e3e64c288648fb8f"
+    },
+    "emi_20220129_lex-fridman-ai-podcast-iii-part-3": {
+      "n_turns": 68,
+      "n_elon_turns": 34,
+      "n_paragraphs": 80,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:16ee37e357c10fefd71e9e74c91766ca3ae108cd2126ed47bf48d153af0f2482"
+    },
+    "emi_20220216_lex-fridmans-ai-podcast-iii-part-4": {
+      "n_turns": 72,
+      "n_elon_turns": 36,
+      "n_paragraphs": 81,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:653cd204fcccf35a52499a740650174b7c96adee34c4eac506a38d0bd4f8fa3c"
+    },
+    "emi_20220323_giga-berlin-delivery-day": {
+      "n_turns": 23,
+      "n_elon_turns": 12,
+      "n_paragraphs": 38,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:5f1919c6eaf40d55c397b8a9a3683d2abf063309987cc560337a9bc26bd38fd1"
+    },
+    "emi_20220419_lex-fridman-podcast-iii-part-5": {
+      "n_turns": 138,
+      "n_elon_turns": 67,
+      "n_paragraphs": 148,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:fcce80a7fd2f90aa6e8c7af839d05af9251acdf17fbeb828b0cadb443f8f788c"
+    },
+    "emi_20220623_ted-interview-2022-at-giga-texas-part-1": {
+      "n_turns": 113,
+      "n_elon_turns": 56,
+      "n_paragraphs": 125,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:919b4b99b299539689ace339ff95f6933746d78eb7f873d9d8b58e4d131e9ddf"
+    },
+    "emi_20221001_ted-interview-2022-part-2": {
+      "n_turns": 94,
+      "n_elon_turns": 47,
+      "n_paragraphs": 98,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:331f4e7d3a4705e6f7b1feb18f17bccb19b6dcf44ba0ea8c7073908057408c66"
+    },
+    "emi_20221111_advertising-and-the-future": {
+      "n_turns": 78,
+      "n_elon_turns": 33,
+      "n_paragraphs": 110,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:d09a4d2cb3e03b933f487848ff323a6cc90d917cba6c4b3dd87d3a23ea3ba8ad"
+    },
+    "emi_20230113_ron-baron": {
+      "n_turns": 42,
+      "n_elon_turns": 21,
+      "n_paragraphs": 50,
+      "n_blockquotes_excluded": 7,
+      "content_hash": "sha256:359b772e2c2fb7c456189a5abc4a67024c6875e050ab29f01a7b2b81ed56c602"
+    },
+    "emi_20230119_ron-baron-ii": {
+      "n_turns": 55,
+      "n_elon_turns": 26,
+      "n_paragraphs": 65,
+      "n_blockquotes_excluded": 5,
+      "content_hash": "sha256:efc5deb958f3bd60ba53b54a5097b4aa32eab72f07e1e86f8bb427f01116f11a"
+    },
+    "emi_20230317_wgs2023-english": {
+      "n_turns": 36,
+      "n_elon_turns": 18,
+      "n_paragraphs": 56,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:f10504a8aac67269c0bf28237fc955b890249a64a4e15e09b364463fbfcda035"
+    },
+    "emi_20230428_master-plan-3": {
+      "n_turns": 44,
+      "n_elon_turns": 22,
+      "n_paragraphs": 66,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:638eac0462254e8ffa7ed30dd90cfb337069a7c9618c958559f407b08af14d6f"
+    },
+    "emi_20230502_real-time-bill-maher-en": {
+      "n_turns": 83,
+      "n_elon_turns": 41,
+      "n_paragraphs": 83,
+      "n_blockquotes_excluded": 0,
+      "content_hash": "sha256:ecc2b0abb6cf8f19c6040b7b96636170ee2440395b329b4a5868d45f92bc4183"
+    }
+  }
+}
