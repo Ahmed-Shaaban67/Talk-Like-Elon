@@ -1,0 +1,5 @@
+# Data-collection dependencies (M1). NOT runtime deps of the API — those live in /requirements.txt (M6).
+# Install: pip install -r scripts/requirements-collect.txt
+requests==2.34.2
+beautifulsoup4==4.15.0
+pytest==9.1.1

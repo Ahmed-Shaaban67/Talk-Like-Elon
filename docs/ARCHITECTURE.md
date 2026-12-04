@@ -9,7 +9,7 @@
 data/raw/<interview_id>.json  +  data/sources.json
         │  M2: prepare_dataset.py
         ▼
-data/elon_qa.json  (question, answer, interview_id, split)
+data/elon_qa.json  (question, answer, interview_id, group_id, split)
         │  M3: notebook.ipynb (Unsloth + LoRA)
         ▼
 LoRA checkpoint ──► M4: evaluation (base vs fine-tuned)
