@@ -133,7 +133,7 @@ Label variants seen: `<strong>Elon Musk:</strong>`, `<strong>Elon Musk: </strong
 
 ### Rules
 
-1. **A turn** starts at a transcript `<p>` whose leading bold text contains a `:` (the label is the bold text before the first `:`), or whose leading bold text is directly followed by `:`. A label longer than 8 words or containing `.`, `?` or `!` is not a label. Following `<p>` without a label are continuation paragraphs of the same turn, joined with `"\n\n"`. Each label starts a new turn, even if it is the same speaker as the previous turn.
+1. **A turn** starts at a transcript `<p>` whose leading bold text contains a `:` (the label is the bold text before the first `:`), or whose leading bold text is directly followed by `:`. An unbolded label followed by `:` also starts a turn if the exact label appears as a bold speaker label elsewhere on the same page. A label longer than 8 words or containing `.`, `?` or `!` is not a bold label. Following `<p>` without a recognized label are continuation paragraphs of the same turn, joined with `"\n\n"`. Each label starts a new turn, even if it is the same speaker as the previous turn.
 2. **`preamble`** holds the site author's `<p>` paragraphs that appear *before the first speaker label* (summary, video link note). It is never part of `transcript`.
 3. **Original wording is preserved.** Only whitespace is normalized: inside a paragraph, runs of spaces, tabs, source newlines and non-breaking spaces (U+00A0) become one space and each line is stripped. `<br>` becomes `"\n"`. Paragraphs that are empty after this are skipped. Timestamps like `(15:00)`, stage directions like `(laughs)`, `[unintelligible]` markers and typos are **kept** — removing them is M2's decision.
 4. **Not text:** images, captions, pull quotes (`<blockquote>`), embedded videos, ads, share buttons, related posts and comments are excluded. The number of excluded pull quotes is recorded as `n_blockquotes_excluded` in the manifest.
@@ -166,9 +166,9 @@ A JSON array of objects (owned by M2; listed here so the interfaces line up):
 
 Rules:
 - `answer` must come from a turn with `role == "elon"`; `question` from a turn with `role == "other"`. Turns with `role == "unknown"` are not used as answers.
-- Split ratio ≈ 80 / 10 / 10, **assigned per `group_id`, not per row or per post** (all pairs of one conversation share a split).
-- Split is fixed with a seed (`42`) and never changes after M3 starts training.
-- Length limits / filtering rules: _to be set by M2 and recorded here._
+- Split ratio ≈ 80 / 10 / 10 by pair count, **assigned per `group_id`**, not per row or post. The frozen mapping is `data/split_groups.json`; unknown or missing groups stop dataset generation.
+- The mapping replaces the original seed-42 group-count assignment, whose test set had 43 pairs. Do not change the mapping after M3 starts training. Models already trained on the prior assignment must be retrained and re-evaluated before comparison.
+- Defaults: min question 8, min answer 15, max question 1500 and max answer 2500 characters; skip posts with fewer than 5 Elon turns. Remove timestamps at the start and a short list of stage directions. A pair containing a known speaker label at a paragraph start is excluded for review.
 - `group_id` in `elon_qa.json` is **proposed** by M1; M2 may instead keep it in a separate manifest.
 
 ## 5. M1 → M2 handoff and acceptance
@@ -187,3 +187,4 @@ Handoff details: [`HANDOFF_M1_M2.md`](HANDOFF_M1_M2.md).
 | 1 | Is `group_id` stored in `elon_qa.json` or in a separate split manifest? | M2 |
 | 2 | Should presentation-style posts (few Q&A turns, e.g. Battery Day) be excluded? M1 reports `n_turns` / `n_elon_turns` so M2 can filter. | M2 + M4 |
 | 3 | Rights: `elon_qa.json` is a required public file and will contain transcript text — discuss in report §9. | All |
+

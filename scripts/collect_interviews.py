@@ -329,11 +329,18 @@ def parse_post(html: str) -> dict:
         return result
     result["n_blockquotes_excluded"] = sum(
         1 for q in content.find_all("blockquote") if not _excluded_ancestor(q, content))
+    paragraphs = [p for p in content.find_all("p") if not _excluded_ancestor(p, content)]
+    # Only accept unformatted labels that also occur as a bold label on this page.
+    # Arbitrary colon-prefixed prose must not become a new speaker.
+    known_labels = {label for p in paragraphs for label, _ in [split_label(p)] if label}
     current = None
-    for p in content.find_all("p"):                         # any depth, document order
-        if _excluded_ancestor(p, content):
-            continue
+    for p in paragraphs:                                    # any depth, document order
         label, text = split_label(p)
+        if label is None and ":" in text:
+            candidate, remainder = text.split(":", 1)
+            candidate = normalize_ws(candidate)
+            if candidate in known_labels:
+                label, text = candidate, normalize_ws(remainder)
         if label is None and not text:
             continue                                       # empty paragraph
         if label is not None:
@@ -643,3 +650,4 @@ def main(argv: list[str] | None = None) -> int:
 
 if __name__ == "__main__":
     sys.exit(main())
+

@@ -14,15 +14,15 @@
       "Elon Musk",
       "Mathias Döpfner"
     ],
-    "n_turns": 95,
-    "n_elon_turns": 48,
+    "n_turns": 97,
+    "n_elon_turns": 49,
     "n_paragraphs": 103,
     "n_blockquotes_excluded": 0,
-    "content_hash": "sha256:ef7f1299e96573569f0c107cd45439561c5372f36eef4cad9da795c058a06aa9",
+    "content_hash": "sha256:c6cdc10be704776199cc3c46928da6524cfbff178cac362103840fc9fff80496",
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:42:34Z",
+    "retrieved_at": "2026-12-05T17:46:36Z",
     "raw_path": "data/raw/emi_20201211_axel-springer-award-2020.json"
   },
   {
@@ -48,7 +48,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:42:37Z",
+    "retrieved_at": "2026-12-05T17:46:36Z",
     "raw_path": "data/raw/emi_20201222_lex-fridmans-artificial-intelligence-podcast-i-2.json"
   },
   {
@@ -74,7 +74,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:42:38Z",
+    "retrieved_at": "2026-12-05T17:46:36Z",
     "raw_path": "data/raw/emi_20210113_lex-fridmans-artificial-intelligence-podcast-ii.json"
   },
   {
@@ -100,7 +100,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:42:40Z",
+    "retrieved_at": "2026-12-05T17:46:36Z",
     "raw_path": "data/raw/emi_20210121_ted-talk-2017-english.json"
   },
   {
@@ -108,7 +108,7 @@
     "group_id": "grp_rogan-1169",
     "part": 1,
     "superseded_by": "emi_20210421_the-joe-rogan-experience-1169-elon-musk-the-full-interview",
-    "superseded_overlap": 0.986,
+    "superseded_overlap": 1.0,
     "title": "The Joe Rogan Experience #1169 – Elon Musk (I)",
     "published_date": "2021-01-25",
     "source_url": "https://elonmuskinterviews.wordpress.com/2021/01/25/the-joe-rogan-experience-1169-elon-musk-i-english/",
@@ -118,15 +118,15 @@
       "Elon Musk",
       "Joe Rogan"
     ],
-    "n_turns": 119,
+    "n_turns": 120,
     "n_elon_turns": 60,
     "n_paragraphs": 124,
     "n_blockquotes_excluded": 0,
-    "content_hash": "sha256:9b2dd8486b2ce66a38cf161d239146329166d62dde3f4d2d612724150c023ffd",
+    "content_hash": "sha256:bb51054e9d0849d3f87d1bfe11b246cd0e931c0ccabb71f988f338dda76f4290",
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:42:43Z",
+    "retrieved_at": "2026-12-05T17:46:36Z",
     "raw_path": "data/raw/emi_20210125_the-joe-rogan-experience-1169-elon-musk-i-english.json"
   },
   {
@@ -154,7 +154,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:42:45Z",
+    "retrieved_at": "2026-12-05T17:46:36Z",
     "raw_path": "data/raw/emi_20210128_the-joe-rogan-experience-1169-elon-musk-ii-english.json"
   },
   {
@@ -181,7 +181,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:42:46Z",
+    "retrieved_at": "2026-12-05T17:46:36Z",
     "raw_path": "data/raw/emi_20210203_the-joe-rogan-experience-1169-elon-musk-iii-english.json"
   },
   {
@@ -208,7 +208,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:42:48Z",
+    "retrieved_at": "2026-12-05T17:46:36Z",
     "raw_path": "data/raw/emi_20210209_the-joe-rogan-experience-1169-elon-musk-iv-english.json"
   },
   {
@@ -234,7 +234,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:42:51Z",
+    "retrieved_at": "2026-12-05T17:46:36Z",
     "raw_path": "data/raw/emi_20210216_1-on-1-with-sandy-munro-english.json"
   },
   {
@@ -261,7 +261,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:42:52Z",
+    "retrieved_at": "2026-12-05T17:46:36Z",
     "raw_path": "data/raw/emi_20210224_the-joe-rogan-experience-1169-elon-musk-v-english.json"
   },
   {
@@ -287,7 +287,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:42:55Z",
+    "retrieved_at": "2026-12-05T17:46:36Z",
     "raw_path": "data/raw/emi_20210302_the-joe-rogan-experience-1470-elon-musk-i-english.json"
   },
   {
@@ -319,7 +319,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:42:56Z",
+    "retrieved_at": "2026-12-05T17:46:36Z",
     "raw_path": "data/raw/emi_20210308_axel-springer-award-2020-pioneers-talk-english.json"
   },
   {
@@ -345,7 +345,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:42:58Z",
+    "retrieved_at": "2026-12-05T17:46:36Z",
     "raw_path": "data/raw/emi_20210310_elon-musk-on-how-to-build-the-future-interview-with-sam-altman-english.json"
   },
   {
@@ -371,7 +371,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:01Z",
+    "retrieved_at": "2026-12-05T17:46:36Z",
     "raw_path": "data/raw/emi_20210315_interview-with-elon-musk-on-chinese-television-2015-english.json"
   },
   {
@@ -397,7 +397,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:02Z",
+    "retrieved_at": "2026-12-05T17:46:36Z",
     "raw_path": "data/raw/emi_20210317_the-joe-rogan-experience-1470-elon-musk-ii-english.json"
   },
   {
@@ -423,7 +423,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:05Z",
+    "retrieved_at": "2026-12-05T17:46:36Z",
     "raw_path": "data/raw/emi_20210321_everyday-astronaut-a-conversation-with-elon-musk-about-starship-english.json"
   },
   {
@@ -449,7 +449,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:06Z",
+    "retrieved_at": "2026-12-05T17:46:36Z",
     "raw_path": "data/raw/emi_20210327_starship-presentation-2019-english.json"
   },
   {
@@ -475,7 +475,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:09Z",
+    "retrieved_at": "2026-12-05T17:46:36Z",
     "raw_path": "data/raw/emi_20210330_the-joe-rogan-experience-1470-elon-musk-iii-english.json"
   },
   {
@@ -494,15 +494,15 @@
       "Jamie",
       "Joe Rogan"
     ],
-    "n_turns": 157,
+    "n_turns": 158,
     "n_elon_turns": 77,
     "n_paragraphs": 160,
     "n_blockquotes_excluded": 0,
-    "content_hash": "sha256:e10dbce894d1f64ad1018f8636fced839d88881defdb3073755c78dfd49b1cf4",
+    "content_hash": "sha256:0ee0f6d38172833d764c2e1b8935042df79473cec75a5ef8a1bef8e0f4f66de2",
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:11Z",
+    "retrieved_at": "2026-12-05T17:46:36Z",
     "raw_path": "data/raw/emi_20210401_the-joe-rogan-experience-1470-elon-musk-iv-english.json"
   },
   {
@@ -527,7 +527,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:12Z",
+    "retrieved_at": "2026-12-05T17:46:36Z",
     "raw_path": "data/raw/emi_20210404_2020-annual-shareholder-meeting-and-battery-day-i-shareholder-presentation-english.json"
   },
   {
@@ -553,7 +553,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:14Z",
+    "retrieved_at": "2026-12-05T17:46:36Z",
     "raw_path": "data/raw/emi_20210408_2020-annual-shareholder-meeting-and-battery-day-ii-battery-day-presentation-1-2-english.json"
   },
   {
@@ -572,15 +572,15 @@
       "Jamie",
       "Joe Rogan"
     ],
-    "n_turns": 654,
+    "n_turns": 655,
     "n_elon_turns": 325,
     "n_paragraphs": 678,
     "n_blockquotes_excluded": 0,
-    "content_hash": "sha256:7af393d95473ba762dd09d85962bcbcb2e591d92cb23d46ae87e1d68de661c8e",
+    "content_hash": "sha256:36b849bbe9be36c81c3f7bec561c52ca9b68a37e26bd65d6d7d6bd110f13facc",
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:17Z",
+    "retrieved_at": "2026-12-05T17:46:36Z",
     "raw_path": "data/raw/emi_20210410_the-joe-rogan-experience-1470-elon-musk-the-full-interview.json"
   },
   {
@@ -606,7 +606,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:19Z",
+    "retrieved_at": "2026-12-05T17:46:36Z",
     "raw_path": "data/raw/emi_20210413_2020-annual-shareholder-meeting-and-battery-day-iii-battery-day-presentation-2-2.json"
   },
   {
@@ -648,7 +648,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:21Z",
+    "retrieved_at": "2026-12-05T17:46:36Z",
     "raw_path": "data/raw/emi_20210419_2020-annual-shareholder-meeting-and-battery-day-iv-questions-and-answers.json"
   },
   {
@@ -676,7 +676,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:23Z",
+    "retrieved_at": "2026-12-05T17:46:36Z",
     "raw_path": "data/raw/emi_20210421_the-joe-rogan-experience-1169-elon-musk-the-full-interview.json"
   },
   {
@@ -702,7 +702,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:24Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20210423_entrepreneurship-on-khan-academy-interview-by-sal-khan-with-elon-musk.json"
   },
   {
@@ -744,7 +744,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:27Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20210424_2020-annual-shareholder-meeting-and-battery-day-all-in-one-version-english.json"
   },
   {
@@ -773,7 +773,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:29Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20210428_khan-academys-entrepreneurship-interview-with-elon-musk-part-2-2013-english.json"
   },
   {
@@ -802,7 +802,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:31Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20210429_khan-academys-interview-with-elon-musk-in-2013-all-in-one-version-english.json"
   },
   {
@@ -827,7 +827,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:33Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20210507_neuralink-demo-event-2020-i-the-presentation.json"
   },
   {
@@ -868,7 +868,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:34Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20210527_neuralink-demo-event-2020-ii-questions-and-answers.json"
   },
   {
@@ -900,7 +900,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:37Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20210607_third-row-tesla-podcast-elon-musks-story-part-i-english.json"
   },
   {
@@ -927,7 +927,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:39Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20210613_model-s-plaid-delivery-event-english.json"
   },
   {
@@ -959,7 +959,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:41Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20210629_third-row-tesla-podcast-elon-musks-story-part-ii-english.json"
   },
   {
@@ -993,7 +993,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:42Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20210814_third-row-tesla-podcast-elon-musks-story-part-3.json"
   },
   {
@@ -1020,7 +1020,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:45Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20210831_tesla-ai-day-the-presentation-i.json"
   },
   {
@@ -1046,7 +1046,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:47Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20210926_world-internet-conference-china-2021-english.json"
   },
   {
@@ -1074,7 +1074,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:48Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20210929_tesla-ai-day-the-presentation-ii.json"
   },
   {
@@ -1106,7 +1106,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:51Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20211007_codecon-2021-english.json"
   },
   {
@@ -1138,7 +1138,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:53Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20211104_codecon-2021-ii-english.json"
   },
   {
@@ -1170,7 +1170,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:54Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20211119_tesla-ai-day-the-tesla-bot.json"
   },
   {
@@ -1197,7 +1197,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:56Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20211217_wall-street-journal-interview-2021-english.json"
   },
   {
@@ -1223,7 +1223,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:43:59Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20211218_times-2021-person-of-the-year.json"
   },
   {
@@ -1249,7 +1249,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:44:00Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20220118_lex-fridman-ai-podcast-iii-part-1.json"
   },
   {
@@ -1275,7 +1275,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:44:02Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20220123_lex-fridman-podcast-iii-part-2.json"
   },
   {
@@ -1301,7 +1301,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:44:05Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20220129_lex-fridman-ai-podcast-iii-part-3.json"
   },
   {
@@ -1327,7 +1327,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:44:07Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20220216_lex-fridmans-ai-podcast-iii-part-4.json"
   },
   {
@@ -1356,7 +1356,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:44:08Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20220323_giga-berlin-delivery-day.json"
   },
   {
@@ -1384,7 +1384,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:44:11Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20220419_lex-fridman-podcast-iii-part-5.json"
   },
   {
@@ -1410,7 +1410,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:44:12Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20220623_ted-interview-2022-at-giga-texas-part-1.json"
   },
   {
@@ -1436,7 +1436,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:44:15Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20221001_ted-interview-2022-part-2.json"
   },
   {
@@ -1464,7 +1464,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:44:16Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20221111_advertising-and-the-future.json"
   },
   {
@@ -1490,7 +1490,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:44:18Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20230113_ron-baron.json"
   },
   {
@@ -1517,7 +1517,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:44:21Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20230119_ron-baron-ii.json"
   },
   {
@@ -1543,7 +1543,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:44:23Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20230317_wgs2023-english.json"
   },
   {
@@ -1570,7 +1570,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:44:24Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20230428_master-plan-3.json"
   },
   {
@@ -1596,7 +1596,7 @@
     "status": "ok",
     "error": null,
     "duplicate_of": null,
-    "retrieved_at": "2026-12-01T23:44:26Z",
+    "retrieved_at": "2026-12-05T17:46:37Z",
     "raw_path": "data/raw/emi_20230502_real-time-bill-maher-en.json"
   }
 ]

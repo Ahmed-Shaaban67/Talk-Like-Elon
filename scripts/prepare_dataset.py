@@ -29,6 +29,7 @@ SOURCES = ROOT / "data" / "sources.json"
 RAW_DIR = ROOT / "data" / "raw"
 OUT_PATH = ROOT / "data" / "elon_qa.json"
 PROCESSED_DIR = ROOT / "data" / "processed"
+SPLIT_PATH = ROOT / "data" / "split_groups.json"
 
 SPLIT_SEED = 42
 TRAIN_RATIO = 0.80
@@ -88,6 +89,8 @@ def extract_pairs(
     transcript = doc.get("transcript") or []
     pairs: list[dict[str, str]] = []
     q_idx = 0
+    names = [s.get("speaker", "") for s in doc.get("speakers", []) if s.get("speaker")]
+    label_re = re.compile(r"(?:^|\n)\s*(?:" + "|".join(re.escape(n) for n in sorted(set(names), key=len, reverse=True)) + r")\s*:", re.IGNORECASE) if names else None
     for prev, cur in zip(transcript, transcript[1:]):
         if prev.get("role") != "other" or cur.get("role") != "elon":
             continue
@@ -100,6 +103,9 @@ def extract_pairs(
         if max_q is not None and len(q) > max_q:
             continue
         if max_a is not None and len(a) > max_a:
+            continue
+        if label_re and (label_re.search(q) or label_re.search(a)):
+            q_idx += 1
             continue
         pairs.append(
             {
@@ -188,13 +194,18 @@ def build_dataset(
         )
         rows.extend(pairs)
 
-    if missing_raw and not rows:
+    if missing_raw:
         raise FileNotFoundError(
-            f"No raw transcripts found under {raw_dir}. "
+            f"{missing_raw} required raw transcripts missing under {raw_dir}. "
             "Run: python scripts/collect_interviews.py"
         )
 
-    split_map = assign_splits([r["group_id"] for r in rows])
+    if not rows:
+        raise ValueError("No usable Q&A pairs produced; check inputs and filters.")
+    split_map = json.loads(SPLIT_PATH.read_text(encoding="utf-8"))
+    groups = {r["group_id"] for r in rows}
+    if groups != set(split_map) or not set(split_map.values()) <= {"train", "validation", "test"}:
+        raise ValueError("Dataset groups do not match the frozen split mapping; review data/split_groups.json.")
     for r in rows:
         r["split"] = split_map[r["group_id"]]
 
@@ -217,7 +228,7 @@ def build_dataset(
             "max_q": max_q,
             "max_a": max_a,
             "min_elon_turns": min_elon_turns,
-            "split_seed": SPLIT_SEED,
+            "split_mapping": str(SPLIT_PATH.relative_to(ROOT)),
         },
     }
     return rows, stats
@@ -270,3 +281,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
