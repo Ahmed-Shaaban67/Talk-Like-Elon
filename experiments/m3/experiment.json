@@ -1,0 +1,26 @@
+{
+  "base_model": "Qwen/Qwen2.5-3B-Instruct",
+  "training_model": "unsloth/Qwen2.5-3B-Instruct-bnb-4bit",
+  "dataset_commit": "dbb2c3100676c3c82d277123a1cd0c70fb7f4199",
+  "dataset_sha256": "12755a4a59634fbc6e381b4473650dcc97e24d5a4bbbb5730c507a6791ea9185",
+  "system_prompt": "Answer questions in a conversational style inspired by Elon Musk. Do not claim to be Elon Musk.",
+  "seed": 42,
+  "max_seq_length": 2048,
+  "train_examples": 1635,
+  "validation_examples": 204,
+  "gpu": "Tesla T4",
+  "best_checkpoint": "/kaggle/working/elon_m3_experiment/checkpoints/checkpoint-205",
+  "best_validation_loss": 2.4699597358703613,
+  "epochs": 2,
+  "learning_rate": 0.0002,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "train_seconds": 979.9,
+  "versions": {
+    "unsloth": "2026.12.5",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.17.0",
+    "datasets": "4.8.5",
+    "peft": "0.21.2"
+  }
+}
