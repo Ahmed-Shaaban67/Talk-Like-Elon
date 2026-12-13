@@ -1,0 +1,12 @@
+# Tested M4 environment: Python 3.11.3, Windows x64.
+# Install CUDA PyTorch first using the command in README.md.
+torch==2.11.0+cu128
+transformers==5.17.0
+peft==0.21.2
+accelerate==1.16.0
+bitsandbytes==0.51.0
+safetensors==0.8.0
+huggingface-hub==1.33.0
+rouge-score==0.1.2
+tqdm==4.70.1
+llama-cpp-python==0.3.19
