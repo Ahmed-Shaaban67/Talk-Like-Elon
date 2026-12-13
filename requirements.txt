@@ -1,2 +1,8 @@
-# Runtime dependencies for the FastAPI app — owned by M6.
-# Pin exact versions (package==x.y.z). Training-only libraries do NOT go here.
+# M6 runtime, Python 3.12 x86-64. Use prebuilt CPU wheels in Codespaces.
+--extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+--only-binary llama-cpp-python
+fastapi==0.168.0
+pydantic==2.14.4
+uvicorn==0.56.0
+huggingface-hub==2.7.0
+llama-cpp-python==0.3.38

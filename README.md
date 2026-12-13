@@ -44,4 +44,4 @@ Interviews → Raw transcripts → Q&A dataset → LoRA fine-tuning → Evaluati
 
 ## Running the app
 
-_To be completed by M6/M7 once the backend and UI exist._
+See the [FastAPI setup and UI handoff](app/README.md) for installation, the local UI fixture, the official CPU command and the Codespaces smoke test.
