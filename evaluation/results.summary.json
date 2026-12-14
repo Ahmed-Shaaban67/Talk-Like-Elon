@@ -1,0 +1,19 @@
+{
+  "completed": 207,
+  "expected": 207,
+  "complete": true,
+  "base": {
+    "mean_rouge_l": 0.106,
+    "mean_latency_ms": 3388.31,
+    "mean_generated_tokens": 79.48,
+    "empty_answers": 0,
+    "token_limit_hits": 4
+  },
+  "fine_tuned": {
+    "mean_rouge_l": 0.1242,
+    "mean_latency_ms": 7137.92,
+    "mean_generated_tokens": 89.1,
+    "empty_answers": 0,
+    "token_limit_hits": 44
+  }
+}

@@ -1,0 +1,2 @@
+# Preserve byte-for-byte artifacts referenced by run SHA256 metadata.
+results*.jsonl -text

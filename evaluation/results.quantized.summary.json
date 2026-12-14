@@ -1,0 +1,12 @@
+{
+  "completed": 207,
+  "expected": 207,
+  "complete": true,
+  "quantized": {
+    "mean_rouge_l": 0.1073,
+    "mean_latency_ms": 6278.1,
+    "mean_generated_tokens": 138.24,
+    "empty_answers": 0,
+    "token_limit_hits": 104
+  }
+}

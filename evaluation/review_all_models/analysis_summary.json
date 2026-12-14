@@ -1,0 +1,241 @@
+{
+  "total_questions": 207,
+  "seed": 42,
+  "sample_counts": {
+    "grp_battery-day-2020": 13,
+    "grp_khan-academy-2013": 12,
+    "emi_20230502_real-time-bill-maher-en": 5
+  },
+  "group_counts": {
+    "grp_battery-day-2020": 87,
+    "grp_khan-academy-2013": 83,
+    "emi_20230502_real-time-bill-maher-en": 37
+  },
+  "repetition_threshold": 0.25,
+  "models": {
+    "base": {
+      "count": 207,
+      "mean_rouge_l": 0.10599818619713337,
+      "mean_latency_ms": 3388.3134782608695,
+      "median_latency_ms": 2815.01,
+      "mean_tokens_per_second": 23.364927536231885,
+      "mean_generated_tokens": 79.48309178743962,
+      "empty_answers": 0,
+      "token_limit_hits": 4,
+      "high_repetition_flags": 0,
+      "limit_and_repetition": 0,
+      "aggregate_tokens_per_second": 23.45801009776585,
+      "finish_reasons": {
+        "not_recorded": 207
+      }
+    },
+    "fine_tuned": {
+      "count": 207,
+      "mean_rouge_l": 0.12421478582778077,
+      "mean_latency_ms": 7137.920483091787,
+      "median_latency_ms": 3916.84,
+      "mean_tokens_per_second": 12.480434782608695,
+      "mean_generated_tokens": 89.10144927536231,
+      "empty_answers": 0,
+      "token_limit_hits": 44,
+      "high_repetition_flags": 49,
+      "limit_and_repetition": 43,
+      "aggregate_tokens_per_second": 12.482830186526266,
+      "finish_reasons": {
+        "not_recorded": 207
+      }
+    },
+    "quantized": {
+      "count": 207,
+      "mean_rouge_l": 0.10732682820707001,
+      "mean_latency_ms": 6278.097101449275,
+      "median_latency_ms": 9533.92,
+      "mean_tokens_per_second": 18.408115942028985,
+      "mean_generated_tokens": 138.23671497584542,
+      "empty_answers": 0,
+      "token_limit_hits": 104,
+      "high_repetition_flags": 109,
+      "limit_and_repetition": 104,
+      "aggregate_tokens_per_second": 22.018887688744726,
+      "finish_reasons": {
+        "stop": 103,
+        "length": 104
+      }
+    }
+  },
+  "rouge_paired": {
+    "fine_tuned_vs_base": {
+      "left_higher": 114,
+      "right_higher": 90,
+      "ties": 3,
+      "mean_delta": 0.018216599630647385
+    },
+    "quantized_vs_fine_tuned": {
+      "left_higher": 72,
+      "right_higher": 120,
+      "ties": 15,
+      "mean_delta": -0.01688795762071075
+    },
+    "quantized_vs_base": {
+      "left_higher": 83,
+      "right_higher": 121,
+      "ties": 3,
+      "mean_delta": 0.001328642009936637
+    }
+  },
+  "by_group": {
+    "emi_20230502_real-time-bill-maher-en": {
+      "base": {
+        "count": 37,
+        "mean_rouge_l": 0.09922966159986438,
+        "mean_latency_ms": 3633.2032432432434,
+        "median_latency_ms": 3044.12,
+        "mean_tokens_per_second": 24.166486486486487,
+        "mean_generated_tokens": 88.1891891891892,
+        "empty_answers": 0,
+        "token_limit_hits": 1,
+        "high_repetition_flags": 0,
+        "limit_and_repetition": 0,
+        "aggregate_tokens_per_second": 24.273122995031116,
+        "finish_reasons": {
+          "not_recorded": 37
+        }
+      },
+      "fine_tuned": {
+        "count": 37,
+        "mean_rouge_l": 0.1176183597709777,
+        "mean_latency_ms": 5204.884054054054,
+        "median_latency_ms": 2219.3,
+        "mean_tokens_per_second": 12.743243243243244,
+        "mean_generated_tokens": 67.08108108108108,
+        "empty_answers": 0,
+        "token_limit_hits": 5,
+        "high_repetition_flags": 6,
+        "limit_and_repetition": 5,
+        "aggregate_tokens_per_second": 12.888102863469555,
+        "finish_reasons": {
+          "not_recorded": 37
+        }
+      },
+      "quantized": {
+        "count": 37,
+        "mean_rouge_l": 0.09467933034030313,
+        "mean_latency_ms": 6994.995135135136,
+        "median_latency_ms": 10407.57,
+        "mean_tokens_per_second": 17.861891891891894,
+        "mean_generated_tokens": 147.0810810810811,
+        "empty_answers": 0,
+        "token_limit_hits": 20,
+        "high_repetition_flags": 20,
+        "limit_and_repetition": 20,
+        "aggregate_tokens_per_second": 21.02661663655891,
+        "finish_reasons": {
+          "stop": 17,
+          "length": 20
+        }
+      }
+    },
+    "grp_battery-day-2020": {
+      "base": {
+        "count": 87,
+        "mean_rouge_l": 0.11063442019456687,
+        "mean_latency_ms": 3856.6220689655174,
+        "median_latency_ms": 3211.25,
+        "mean_tokens_per_second": 23.33103448275862,
+        "mean_generated_tokens": 90.183908045977,
+        "empty_answers": 0,
+        "token_limit_hits": 2,
+        "high_repetition_flags": 0,
+        "limit_and_repetition": 0,
+        "aggregate_tokens_per_second": 23.38417050809636,
+        "finish_reasons": {
+          "not_recorded": 87
+        }
+      },
+      "fine_tuned": {
+        "count": 87,
+        "mean_rouge_l": 0.11878649706143213,
+        "mean_latency_ms": 8735.172183908046,
+        "median_latency_ms": 6060.53,
+        "mean_tokens_per_second": 12.55241379310345,
+        "mean_generated_tokens": 109.79310344827586,
+        "empty_answers": 0,
+        "token_limit_hits": 23,
+        "high_repetition_flags": 24,
+        "limit_and_repetition": 22,
+        "aggregate_tokens_per_second": 12.569082914076608,
+        "finish_reasons": {
+          "not_recorded": 87
+        }
+      },
+      "quantized": {
+        "count": 87,
+        "mean_rouge_l": 0.10795349702090751,
+        "mean_latency_ms": 6551.533678160919,
+        "median_latency_ms": 9899.6,
+        "mean_tokens_per_second": 19.463103448275863,
+        "mean_generated_tokens": 150.31034482758622,
+        "empty_answers": 0,
+        "token_limit_hits": 48,
+        "high_repetition_flags": 49,
+        "limit_and_repetition": 48,
+        "aggregate_tokens_per_second": 22.94277221357119,
+        "finish_reasons": {
+          "stop": 39,
+          "length": 48
+        }
+      }
+    },
+    "grp_khan-academy-2013": {
+      "base": {
+        "count": 83,
+        "mean_rouge_l": 0.1041558133335459,
+        "mean_latency_ms": 2788.2680722891564,
+        "median_latency_ms": 2287.38,
+        "mean_tokens_per_second": 23.04313253012048,
+        "mean_generated_tokens": 64.3855421686747,
+        "empty_answers": 0,
+        "token_limit_hits": 1,
+        "high_repetition_flags": 0,
+        "limit_and_repetition": 0,
+        "aggregate_tokens_per_second": 23.091589653291276,
+        "finish_reasons": {
+          "not_recorded": 83
+        }
+      },
+      "fine_tuned": {
+        "count": 83,
+        "mean_rouge_l": 0.13284525434313071,
+        "mean_latency_ms": 6325.407831325301,
+        "median_latency_ms": 2468.84,
+        "mean_tokens_per_second": 12.287831325301205,
+        "mean_generated_tokens": 77.2289156626506,
+        "empty_answers": 0,
+        "token_limit_hits": 16,
+        "high_repetition_flags": 19,
+        "limit_and_repetition": 16,
+        "aggregate_tokens_per_second": 12.209317995306176,
+        "finish_reasons": {
+          "not_recorded": 83
+        }
+      },
+      "quantized": {
+        "count": 83,
+        "mean_rouge_l": 0.11230799970425692,
+        "mean_latency_ms": 5671.9018072289155,
+        "median_latency_ms": 2125.45,
+        "mean_tokens_per_second": 17.545783132530122,
+        "mean_generated_tokens": 121.63855421686748,
+        "empty_answers": 0,
+        "token_limit_hits": 36,
+        "high_repetition_flags": 40,
+        "limit_and_repetition": 36,
+        "aggregate_tokens_per_second": 21.445814534701128,
+        "finish_reasons": {
+          "stop": 47,
+          "length": 36
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+# Keep the active blind-review forms and decoding key local until review is complete.
+/review_all_models/blind_key.csv
+/review_all_models/reviewer_A.csv
+/review_all_models/reviewer_B.csv
+/review_reproduced/
+__pycache__/

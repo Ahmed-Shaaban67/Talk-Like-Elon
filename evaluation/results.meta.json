@@ -1,0 +1,35 @@
+{
+  "dataset_sha256": "12755a4a59634fbc6e381b4473650dcc97e24d5a4bbbb5730c507a6791ea9185",
+  "base_model": "unsloth/Qwen2.5-3B-Instruct-bnb-4bit",
+  "base_model_revision": "2672b588848527e456d320c11926c794539f47d5",
+  "adapter_files_sha256": {
+    "adapter_config.json": "d550cf935ce9d4e4ae7919793eca4dec5147bb387b78661e300faf63797e0450",
+    "adapter_model.safetensors": "0c952bbb592734b875e792ae0cd9519be7948870c1b62d90ffa8d269079ddac1",
+    "chat_template.jinja": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+    "tokenizer.json": "6b4360dd6a184650ffc48056c2569bc603f896c5adfe94b10f1c79f809638aa5",
+    "tokenizer_config.json": "7a17c7d228125cf2dfb91fcb8d3d493ae772d3fe024f736b7b1b1ca2a57e5849"
+  },
+  "system_prompt": "Answer questions in a conversational style inspired by Elon Musk. Do not claim to be Elon Musk.",
+  "split": "test",
+  "test_count": 207,
+  "seed": 42,
+  "max_new_tokens": 256,
+  "temperature": 0.0,
+  "do_sample": false,
+  "num_beams": 1,
+  "runtime": "Transformers + PEFT + bitsandbytes (4-bit); same base with adapter off/on",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "cuda": "12.8",
+  "python": "3.11.3",
+  "os": "Windows-10-10.0.22631-SP0",
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "transformers": "5.17.0",
+    "peft": "0.21.2",
+    "accelerate": "1.16.0",
+    "bitsandbytes": "0.51.0",
+    "rouge-score": "0.1.2"
+  },
+  "latency_scope": "Synchronized GPU generation only; one unscored warm-up per variant per run",
+  "rouge": "ROUGE-L F1 (English stemming enabled)"
+}
