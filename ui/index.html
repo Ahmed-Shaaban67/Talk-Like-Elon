@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111513"><title>Talk Like Elon — Interview studio</title>
+  <link rel="stylesheet" href="studio.css"><script defer src="planet.js"></script><script defer src="studio.js"></script>
+</head>
+<body>
+<header><div class="bar">
+  <a class="brand" href="./" aria-label="Talk Like Elon home"><span class="mark" aria-hidden="true">◒</span>Talk Like Elon</a>
+  <div class="tools"><span id="health" role="status">Checking API</span><button class="settings" id="configure">⚙ <span>Settings</span></button></div>
+</div></header>
+<main>
+  <section class="hero" aria-labelledby="title">
+    <div class="intro"><p class="label accent"><i></i> INTERVIEW STUDIO</p>
+    <h1 id="title">Talk Like <em>Elon.</em></h1>
+    <p>Explore space, technology, and first principles with an AI trained on Elon Musk interviews.</p></div>
+    <div class="plate" aria-hidden="true"><canvas id="planet" width="680" height="340"></canvas><small>FIG. 01 &nbsp;/&nbsp; MARS</small></div>
+  </section>
+  <div class="workspace">
+    <section class="console"><div class="section-head"><h2>Ask a question</h2><span class="mono">Q / A</span></div>
+      <form id="composer"><label class="sr" for="question">Interview question</label><textarea id="question" required placeholder="What would you like to ask?"></textarea>
+      <div class="sendrow"><small>Each question starts fresh.</small><button class="primary" id="send">Ask model <b aria-hidden="true">↗</b></button></div></form>
+      <div id="feedback" role="status"></div><div id="answers" aria-label="Interview responses"></div>
+    </section>
+    <aside><h2>Try a question</h2><div id="prompts">
+      <button data-topic="Space exploration">What makes Mars worth exploring?</button>
+      <button data-topic="First principles">How do you break down a hard problem?</button>
+      <button data-topic="Technology">What makes electric cars compelling?</button>
+    </div></aside>
+  </div>
+  <footer><span>Talk Like Elon <span class="slash">/</span> Interview studio</span><span>AI-generated answers, not actual quotes.</span></footer>
+</main>
+<dialog id="settings"><form id="preferences"><div class="section-head"><h2>Studio settings</h2><button type="button" id="dismiss" aria-label="Close settings">×</button></div>
+<label>API base URL<input type="url" id="endpoint" placeholder="Default: same-origin proxy"></label>
+<small>Leave blank to use the local backend through the studio.</small>
+<label>Max new tokens (1–512)<input id="tokens" type="number" min="1" max="512" required value="128"></label>
+<label>Temperature (0–1.5)<input id="temperature" type="number" min="0" max="1.5" step="any" required value="0.7"></label>
+<label>Seed<input id="seed" type="number" required value="42"></label>
+<button class="primary">Save settings</button></form></dialog>
+</body></html>
